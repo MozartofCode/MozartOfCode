@@ -2,6 +2,19 @@
   "name": "Bertan Berker",
   "tagline": "I build AI tools you can try.",
   "now": "Getting Vine & Learn ready to launch",
+  "nowRepo": "Wine-LLM",
+  "nowChecked": "2026-11",
+  "nowNames": {
+    "Wine-LLM": "Vine & Learn",
+    "Manhattan-Bytes": "Manhattan Bytes",
+    "Blackjack": "Blackjack Daily",
+    "Earnings-Intelligence-Agent": "earnings-desk",
+    "Token-Tree": "Token Tree",
+    "Beyond-Your-Loop": "Beyond Your Loop",
+    "backtest-the-paper": "paper-checker",
+    "Autonomous-Light-House": "Lanternrest",
+    "ai-visibility-test": "AI Shelf"
+  },
   "button": { "label": "LinkedIn", "link": "https://www.linkedin.com/in/bertan-berker/" },
   "featured": [
     { "id": "manhattan-bytes", "title": "Manhattan Bytes", "line": "A night out on a 3D map", "link": "https://manhattan-bytes.vercel.app", "art": "manhattan-bytes.jpg" },
