@@ -65,11 +65,11 @@ const clip = (x, y, w, h, rx) => `<defs><clipPath id="c"><rect x="${x}" y="${y}"
 
 // Picture card. The phone version is narrower, two to a row, and shows only the title.
 function card(item, phone) {
-  const W = phone ? 150 : 204, x = phone ? 4 : 6, w = W - x * 2, artH = phone ? 80 : 110, h = artH + (phone ? 34 : 54);
+  const W = phone ? 142 : 204, x = phone ? 3 : 6, w = W - x * 2, artH = phone ? 80 : 110, h = artH + (phone ? 34 : 54);
   return svg(W, h + 8, alt(item), [
     clip(x, 0.5, w, h - 1, 12),
     `<g clip-path="url(#c)"><rect x="${x}" width="${w}" height="${h}" fill="#fff"/>${art(item, x, 0, w, artH)}</g>`,
-    heading(item.title, x + 12, artH + 22, phone ? 14 : 16, 600, INK, -0.01),
+    heading(item.title, x + (phone ? 10 : 12), artH + 22, phone ? 13.5 : 16, 600, INK, -0.01),
     phone ? "" : text(item.line, x + 12, artH + 41, 12.5, MUTED),
     outline(x, w, h),
   ].join(""));
