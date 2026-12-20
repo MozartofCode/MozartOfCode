@@ -4,16 +4,15 @@
   "now": "Getting Vine & Learn ready to launch",
   "button": { "label": "LinkedIn", "link": "https://www.linkedin.com/in/bertan-berker/" },
   "featured": [
-    { "id": "manhattan-bytes", "title": "Manhattan Bytes", "line": "A whole night out, on a 3D map.", "action": "Open", "link": "https://manhattan-bytes.vercel.app", "art": "manhattan-bytes.jpg" },
-    { "id": "blackjack-daily", "title": "Blackjack Daily", "line": "One quick game a day against AI bots.", "action": "Play", "link": "https://blackjack-daily.vercel.app/", "art": "blackjack-daily.jpg" },
-    { "id": "vine-and-learn", "title": "Vine & Learn", "line": "Learn wine in ten minutes a day.", "action": "Tour", "link": "https://github.com/MozartofCode/Wine-LLM", "art": "vine-and-learn.jpg" },
-    { "id": "earnings-desk", "title": "earnings-desk", "line": "An AI research desk for stocks.", "action": "Code", "link": "https://github.com/MozartofCode/Earnings-Intelligence-Agent", "art": "earnings-desk.jpg" }
+    { "id": "manhattan-bytes", "title": "Manhattan Bytes", "line": "A night out on a 3D map", "link": "https://manhattan-bytes.vercel.app", "art": "manhattan-bytes.jpg" },
+    { "id": "blackjack-daily", "title": "Blackjack Daily", "line": "Beat the AI, once a day", "link": "https://blackjack-daily.vercel.app/", "art": "blackjack-daily.jpg" },
+    { "id": "vine-and-learn", "title": "Vine & Learn", "line": "Wine in ten minutes a day", "link": "https://github.com/MozartofCode/Wine-LLM", "art": "vine-and-learn.jpg" },
+    { "id": "earnings-desk", "title": "earnings-desk", "line": "AI research for stocks", "link": "https://github.com/MozartofCode/Earnings-Intelligence-Agent", "art": "earnings-desk.jpg" }
   ],
   "plugins": [
-    { "id": "token-tree", "title": "Token Tree", "line": "Your Claude usage, as a bonsai.", "link": "https://github.com/MozartofCode/Token-Tree", "art": "token-tree.svg", "background": ["#eef8ec", "#fdf3f6"] },
-    { "id": "beyond-your-loop", "title": "Beyond Your Loop", "line": "New music, one step at a time.", "link": "https://github.com/MozartofCode/Beyond-Your-Loop", "art": "beyond-your-loop.svg", "background": "#FBF7F0", "zoom": 1.5 },
-    { "id": "paper-checker", "title": "paper-checker", "line": "Do trading papers hold up?", "link": "https://github.com/MozartofCode/backtest-the-paper", "background": "#eef2fb",
-      "bars": [ { "label": "paper’s rule", "value": 3.26 }, { "label": "buy & hold", "value": 12.84 } ] }
+    { "id": "token-tree", "title": "Token Tree", "line": "Your Claude usage, as a bonsai", "link": "https://github.com/MozartofCode/Token-Tree", "art": "token-tree.svg", "background": "#eef8ec" },
+    { "id": "beyond-your-loop", "title": "Beyond Your Loop", "line": "New music, one step at a time", "link": "https://github.com/MozartofCode/Beyond-Your-Loop", "art": "beyond-your-loop.svg", "background": "#FBF7F0" },
+    { "id": "paper-checker", "title": "paper-checker", "line": "Do trading papers hold up?", "link": "https://github.com/MozartofCode/backtest-the-paper", "background": "#eef2fb", "bars": [3.26, 12.84] }
   ],
   "footer": "Python · TypeScript · Java · AWS · PostgreSQL · CS, RIT"
 }
